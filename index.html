@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Steward by Fusion — Back Office for Nonprofits</title>
+  <meta name="description" content="Back office clarity for nonprofits doing meaningful work. We take the administrative weight off your shoulders so you can focus on your mission again." />
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            steward: {
+              red: '#A10100',
+              'red-hover': '#8a0100',
+              light: '#F7F4F1',
+              dark: '#2a2420',
+              darker: '#1d1814',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-steward-light">
+
+  <!-- ============================================ -->
+  <!-- HERO SECTION -->
+  <!-- ============================================ -->
+  <section id="hero" class="min-h-screen bg-steward-light relative overflow-hidden flex items-center justify-center">
+    <div class="absolute inset-0">
+      <img src="images/hero-bg.png" alt="Rachel working late" class="w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-black/50 to-black/60"></div>
+    </div>
+
+    <div class="relative z-10 max-w-4xl mx-auto px-6 text-center">
+      <div class="animate-on-load" style="--delay: 0s">
+        <img src="images/logo.png" alt="Steward by Fusion" class="h-24 md:h-32 mx-auto mb-12" />
+        <p class="text-xl md:text-2xl text-white font-light leading-relaxed max-w-2xl mx-auto mb-4">
+          Back office clarity for nonprofits doing meaningful work.
+        </p>
+        <p class="text-base md:text-lg text-gray-300 font-light max-w-xl mx-auto mb-12">
+          We take the administrative weight off your shoulders so you can focus on your mission again.
+        </p>
+      </div>
+
+      <div class="animate-on-load space-y-4" style="--delay: 0.3s">
+        <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})" class="px-8 py-4 bg-steward-red text-white rounded-full text-lg font-medium hover:bg-steward-red-hover transition-all duration-300 shadow-lg cursor-pointer">
+          Talk to Steward
+        </button>
+        <p class="text-sm text-gray-300 italic">
+          A real conversation. No pressure.
+        </p>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <button onclick="document.getElementById('story').scrollIntoView({behavior:'smooth'})" class="absolute bottom-12 left-1/2 -translate-x-1/2 text-white hover:text-gray-300 transition-colors cursor-pointer animate-on-load" style="--delay: 1s">
+      <div class="scroll-bounce">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+      </div>
+    </button>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- STORY SECTION -->
+  <!-- ============================================ -->
+  <section id="story" class="relative">
+    <div class="absolute inset-0">
+      <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=80&w=2400&auto=format&fit=crop" alt="Late night work" class="w-full h-full object-cover opacity-20" />
+      <div class="absolute inset-0 bg-gradient-to-b from-steward-dark via-steward-darker to-steward-dark"></div>
+    </div>
+
+    <div class="relative z-10 max-w-2xl mx-auto px-6 py-32 md:py-48">
+      <p class="fade-up text-lg md:text-xl text-gray-300 leading-relaxed whitespace-pre-line font-light" style="margin-bottom: 1.75rem">Rachel is sitting at her dining room table at 1:47 AM.</p>
+
+      <p class="fade-up text-lg md:text-xl text-gray-300 leading-relaxed whitespace-pre-line font-light" style="margin-bottom: 2.5rem">Not because she wants to be.
+Because the invoices didn't send themselves.</p>
+
+      <p class="fade-up text-lg md:text-xl text-gray-300 leading-relaxed whitespace-pre-line font-light" style="margin-bottom: 2.5rem">If they don't go out tonight, the money doesn't come in.
+And if the money doesn't come in, payroll next month becomes a conversation she really doesn't want to have.</p>
+
+      <p class="fade-up text-lg md:text-xl text-gray-300 leading-relaxed whitespace-pre-line font-light" style="margin-bottom: 1.75rem">The house is quiet in that late-night way — the kind that feels heavier than silence. The overhead light is off. Just a small lamp, her laptop, and a glass of red wine she poured earlier. It's cold now. Still fine.</p>
+
+      <p class="fade-up text-lg md:text-xl text-gray-300 leading-relaxed whitespace-pre-line font-light" style="margin-bottom: 2.5rem">Her screen is a mosaic of half-finished responsibility.
+QuickBooks in one tab.
+The bank portal in another.
+An email draft to the board she's rewritten six times and still hasn't sent.</p>
+
+      <p class="fade-up text-lg md:text-xl text-gray-300 leading-relaxed whitespace-pre-line font-light" style="margin-bottom: 2.5rem">The board cares. They really do.
+They ask thoughtful questions. They want the organization to succeed.</p>
+
+      <p class="fade-up text-lg md:text-xl text-gray-300 leading-relaxed whitespace-pre-line font-light" style="margin-bottom: 1.75rem">But they also have jobs. And families. And limits.</p>
+
+      <p class="fade-up text-lg md:text-xl text-gray-300 leading-relaxed whitespace-pre-line font-light" style="margin-bottom: 1.75rem">So when something needs to be done — when a ball can't be dropped — it rolls to Rachel.</p>
+
+      <p class="fade-up text-lg md:text-xl text-gray-300 leading-relaxed whitespace-pre-line font-light" style="margin-bottom: 2.5rem">She's the Executive Director.
+She's also HR.
+Accounts receivable.
+IT support.
+Donor follow-up.
+Calendar management.</p>
+
+      <p class="fade-up text-lg md:text-xl text-gray-300 leading-relaxed whitespace-pre-line font-light" style="margin-bottom: 1.75rem">She wasn't hired to be all of this.</p>
+
+      <p class="fade-up text-lg md:text-xl text-gray-300 leading-relaxed whitespace-pre-line font-light" style="margin-bottom: 1.75rem">She was hired because she understands the mission. Because she believes in it. Because when something matters, she shows up.</p>
+
+      <p class="fade-up text-lg md:text-xl text-gray-300 leading-relaxed whitespace-pre-line font-light" style="margin-bottom: 1.75rem">Now she's carrying three roles with the time and tools for maybe one and a half.</p>
+
+      <p class="fade-up text-lg md:text-xl text-gray-300 leading-relaxed whitespace-pre-line font-light" style="margin-bottom: 1.75rem">Quitting isn't an option. If she leaves, the organization stumbles. Maybe it falls. Everyone knows it, even if no one says it out loud.</p>
+
+      <p class="fade-up text-lg md:text-xl text-gray-300 leading-relaxed whitespace-pre-line font-light" style="margin-bottom: 1.75rem">So she stays up.</p>
+
+      <p class="fade-up text-lg md:text-xl text-gray-300 leading-relaxed whitespace-pre-line font-light" style="margin-bottom: 2.5rem">She sends the invoices.
+She reconciles the numbers.
+She makes sure tomorrow won't implode.</p>
+
+      <p class="fade-up text-lg md:text-xl text-gray-300 leading-relaxed whitespace-pre-line font-light" style="margin-bottom: 1.75rem">She glances at the clock and does the math. If her child sleeps past 6:00 AM, she might get four hours. Five if she's lucky.</p>
+
+      <p class="fade-up text-lg md:text-xl text-gray-300 leading-relaxed whitespace-pre-line font-light" style="margin-bottom: 1.75rem">Tomorrow she'll wake up early. Make breakfast. Answer emails. Lead meetings. Be calm. Be decisive. Be the steady center everyone relies on.</p>
+
+      <p class="fade-up text-lg md:text-xl text-gray-300 leading-relaxed whitespace-pre-line font-light" style="margin-bottom: 1.75rem">She'll be super-human again.</p>
+
+      <p class="fade-up text-lg md:text-xl text-gray-300 leading-relaxed whitespace-pre-line font-light" style="margin-bottom: 1.75rem">This is what commitment looks like when the back office is held together by willpower.</p>
+
+      <p class="fade-up text-lg md:text-xl text-gray-300 leading-relaxed whitespace-pre-line font-light" style="margin-bottom: 1.75rem">And Rachel is not the exception. She's the pattern.</p>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- TRANSITION SECTION -->
+  <!-- ============================================ -->
+  <section class="relative bg-steward-light py-32 md:py-48">
+    <div class="absolute inset-0">
+      <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?q=80&w=2400&auto=format&fit=crop" alt="Community meal service" class="w-full h-full object-cover opacity-15" />
+      <div class="absolute inset-0 bg-steward-light/85"></div>
+    </div>
+
+    <div class="relative z-10 max-w-2xl mx-auto px-6 text-center">
+      <h2 class="fade-up text-3xl md:text-4xl font-light text-steward-red mb-12">
+        This is where Steward comes in.
+      </h2>
+
+      <div class="fade-up space-y-6 text-lg md:text-xl text-gray-600 font-light leading-relaxed" style="--delay: 0.2s">
+        <p>Steward exists for the moment when dedication isn't the problem — structure is.</p>
+        <div class="space-y-2 py-6">
+          <p>We replace open tabs with systems.</p>
+          <p>Late nights with predictability.</p>
+          <p>Mental load with ownership.</p>
+        </div>
+        <p class="text-gray-500">
+          Not another tool to manage.<br />
+          Not another vendor to coordinate.
+        </p>
+        <p class="text-steward-red font-normal">
+          A back office that just works — quietly, reliably, professionally.
+        </p>
+      </div>
+
+      <button onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})" class="fade-up mt-12 px-8 py-4 bg-steward-red text-white rounded-full text-base font-medium hover:bg-steward-red-hover transition-all duration-300 shadow-lg cursor-pointer" style="--delay: 0.4s">
+        See How Steward Helps
+      </button>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SERVICES SECTION -->
+  <!-- ============================================ -->
+  <section id="services" class="bg-steward-dark py-32 md:py-48 relative overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=2400&auto=format&fit=crop" alt="Team collaboration" class="w-full h-full object-cover opacity-15" />
+      <div class="absolute inset-0 bg-steward-dark/70"></div>
+    </div>
+
+    <div class="relative z-10 max-w-4xl mx-auto px-6">
+      <h2 class="fade-up text-3xl md:text-4xl font-light text-white text-center mb-16">
+        What Steward Does
+      </h2>
+
+      <div class="grid md:grid-cols-2 gap-6 md:gap-8 mb-16">
+        <div class="fade-up p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm hover:bg-steward-red/20 hover:border-steward-red/30 transition-all duration-300" style="--delay: 0.1s">
+          <p class="text-lg text-gray-300 font-light text-center md:text-left">Back office as a service for nonprofits</p>
+        </div>
+        <div class="fade-up p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm hover:bg-steward-red/20 hover:border-steward-red/30 transition-all duration-300" style="--delay: 0.2s">
+          <p class="text-lg text-gray-300 font-light text-center md:text-left">Book reconciliation, payroll execution, admin ownership</p>
+        </div>
+        <div class="fade-up p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm hover:bg-steward-red/20 hover:border-steward-red/30 transition-all duration-300" style="--delay: 0.3s">
+          <p class="text-lg text-gray-300 font-light text-center md:text-left">Donor communications, scheduling, reporting</p>
+        </div>
+        <div class="fade-up p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm hover:bg-steward-red/20 hover:border-steward-red/30 transition-all duration-300" style="--delay: 0.4s">
+          <p class="text-lg text-gray-300 font-light text-center md:text-left">Website and email support when needed</p>
+        </div>
+        <div class="fade-up p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm hover:bg-steward-red/20 hover:border-steward-red/30 transition-all duration-300 md:col-span-2 md:max-w-md md:mx-auto" style="--delay: 0.5s">
+          <p class="text-lg text-gray-300 font-light text-center md:text-left">One accountable team, one monthly cost</p>
+        </div>
+      </div>
+
+      <div class="fade-up text-center" style="--delay: 0.7s">
+        <p class="text-xl md:text-2xl text-white/80 font-light italic">
+          Cheaper than hiring. Cleaner than patching vendors.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- TESTIMONIALS SECTION -->
+  <!-- ============================================ -->
+  <section class="bg-steward-light py-32 md:py-48 relative">
+    <div class="absolute inset-0 opacity-30" style="background-image: radial-gradient(circle at 50% 50%, rgba(161,1,0,0.03) 1px, transparent 1px); background-size: 32px 32px;"></div>
+
+    <div class="relative z-10 max-w-6xl mx-auto px-6">
+      <div class="fade-up text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-light text-steward-red mb-4">
+          You're not alone in this.
+        </h2>
+        <p class="text-lg text-gray-600 font-light max-w-2xl mx-auto">
+          Nonprofit leaders who found their way back to the work that matters.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Maria Chen -->
+        <div class="fade-up bg-white/80 backdrop-blur-sm p-8 rounded-2xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow relative" style="--delay: 0s">
+          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-steward-red/20 mb-4"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+          <p class="text-gray-700 font-light leading-relaxed mb-6 text-lg">
+            "Steward gave me my evenings back. I'm not exaggerating — I used to dread Friday afternoons because I knew I'd be reconciling books until midnight. Now I just... don't."
+          </p>
+          <div class="border-t border-gray-200 pt-4">
+            <p class="font-medium text-steward-red">Maria Chen</p>
+            <p class="text-sm text-gray-600">Executive Director</p>
+          </div>
+        </div>
+
+        <!-- James Patterson -->
+        <div class="fade-up bg-white/80 backdrop-blur-sm p-8 rounded-2xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow relative" style="--delay: 0.15s">
+          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-steward-red/20 mb-4"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+          <p class="text-gray-700 font-light leading-relaxed mb-6 text-lg">
+            "Our board finally has confidence in our numbers. Not because we hired an expensive CFO, but because someone is actually paying attention to the details we couldn't track anymore."
+          </p>
+          <div class="border-t border-gray-200 pt-4">
+            <p class="font-medium text-steward-red">James Patterson</p>
+            <p class="text-sm text-gray-600">Board Chair</p>
+          </div>
+        </div>
+
+        <!-- Sarah Williams -->
+        <div class="fade-up bg-white/80 backdrop-blur-sm p-8 rounded-2xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow relative" style="--delay: 0.3s">
+          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-steward-red/20 mb-4"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+          <p class="text-gray-700 font-light leading-relaxed mb-6 text-lg">
+            "I was skeptical at first. Another service promising to fix everything? But they actually understood what we needed. No jargon, no overselling — just steady, reliable work."
+          </p>
+          <div class="border-t border-gray-200 pt-4">
+            <p class="font-medium text-steward-red">Sarah Williams</p>
+            <p class="text-sm text-gray-600">Treasurer</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- CONTACT SECTION -->
+  <!-- ============================================ -->
+  <section id="contact" class="bg-steward-light py-32 md:py-48 relative">
+    <div class="absolute inset-0">
+      <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?q=80&w=2400&auto=format&fit=crop" alt="Puppies" class="w-full h-full object-cover opacity-15" />
+      <div class="absolute inset-0 bg-steward-light/80"></div>
+    </div>
+
+    <div class="relative z-10 max-w-xl mx-auto px-6">
+      <div class="fade-up text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-light text-steward-red mb-6">
+          You don't have to do this alone.
+        </h2>
+        <p class="text-lg text-gray-600 font-light">
+          If this story felt familiar, let's talk.<br />
+          No sales pitch. Just clarity.
+        </p>
+      </div>
+
+      <!-- Form -->
+      <form id="contact-form" action="https://formspree.io/f/xnjojpbg" method="POST" class="fade-up space-y-5" style="--delay: 0.2s">
+        <div>
+          <label class="block text-sm text-gray-600 mb-2 font-light">Name</label>
+          <input type="text" name="name" required placeholder="Your name" class="w-full bg-white border border-gray-200 rounded-xl h-12 px-4 focus:border-steward-red focus:ring-1 focus:ring-steward-red transition-colors outline-none" />
+        </div>
+        <div>
+          <label class="block text-sm text-gray-600 mb-2 font-light">Organization</label>
+          <input type="text" name="organization" required placeholder="Organization name" class="w-full bg-white border border-gray-200 rounded-xl h-12 px-4 focus:border-steward-red focus:ring-1 focus:ring-steward-red transition-colors outline-none" />
+        </div>
+        <div>
+          <label class="block text-sm text-gray-600 mb-2 font-light">Website</label>
+          <input type="text" name="website" placeholder="yourorganization.org" class="w-full bg-white border border-gray-200 rounded-xl h-12 px-4 focus:border-steward-red focus:ring-1 focus:ring-steward-red transition-colors outline-none" />
+        </div>
+        <div>
+          <label class="block text-sm text-gray-600 mb-2 font-light">Role</label>
+          <input type="text" name="role" placeholder="Executive Director, Board Chair, etc." class="w-full bg-white border border-gray-200 rounded-xl h-12 px-4 focus:border-steward-red focus:ring-1 focus:ring-steward-red transition-colors outline-none" />
+        </div>
+        <div>
+          <label class="block text-sm text-gray-600 mb-2 font-light">Approximate monthly admin budget</label>
+          <input type="text" name="monthly_budget" placeholder="Rough estimate is fine" class="w-full bg-white border border-gray-200 rounded-xl h-12 px-4 focus:border-steward-red focus:ring-1 focus:ring-steward-red transition-colors outline-none" />
+        </div>
+        <div>
+          <label class="block text-sm text-gray-600 mb-2 font-light">What's breaking right now?</label>
+          <textarea name="pain_point" rows="4" placeholder="The thing that keeps you up at night..." class="w-full bg-white border border-gray-200 rounded-xl px-4 py-3 focus:border-steward-red focus:ring-1 focus:ring-steward-red transition-colors resize-none outline-none"></textarea>
+        </div>
+
+        <div class="flex gap-3 mt-6">
+          <button type="submit" id="submit-btn" class="flex-1 h-14 bg-steward-red text-white rounded-full text-base font-medium hover:bg-steward-red-hover transition-all duration-300 disabled:opacity-70 shadow-lg cursor-pointer">
+            Start the Conversation
+          </button>
+          <button type="button" id="whatsapp-btn" class="h-14 px-6 bg-[#25D366] text-white rounded-full text-base font-medium hover:bg-[#20BA5A] transition-all duration-300 shadow-lg flex items-center gap-2 cursor-pointer">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            WhatsApp
+          </button>
+        </div>
+      </form>
+
+      <!-- Success state (hidden by default) -->
+      <div id="contact-success" class="hidden text-center space-y-6">
+        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto">
+          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-green-600"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        </div>
+        <h3 class="text-2xl font-light text-steward-red">Thank you.</h3>
+        <p class="text-gray-600 font-light">We'll be in touch soon. No sales pitch — just a real conversation about what might help.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- FOOTER -->
+  <!-- ============================================ -->
+  <footer class="bg-steward-dark py-12 border-t border-steward-red/10">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <img src="images/logo.png" alt="Steward by Fusion" class="h-12 mx-auto mb-6 opacity-80" />
+      <p class="text-xs text-gray-500 mt-4" id="copyright"></p>
+    </div>
+  </footer>
+
+  <!-- ============================================ -->
+  <!-- FLOATING CTA BUTTON -->
+  <!-- ============================================ -->
+  <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})" class="fixed bottom-8 right-8 z-50 bg-steward-red text-white p-4 rounded-full shadow-2xl hover:bg-steward-red-hover transition-all duration-300 hover:scale-110 group cursor-pointer animate-on-load" style="--delay: 1s" aria-label="Contact us">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 21 1.9-5.7a8.5 8.5 0 1 1 3.8 3.8z"/></svg>
+    <span class="absolute right-full mr-3 top-1/2 -translate-y-1/2 bg-steward-dark text-white px-3 py-2 rounded-lg text-sm whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">
+      Give it to Steward
+    </span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
